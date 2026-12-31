@@ -1,0 +1,69 @@
+/* ===== Edabit checkpoint: already written for you, don't touch ===== */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: #eef3e6;
+  color: #1f2a1a;
+  padding: 40px 16px 60px;
+}
+
+header, main, footer { max-width: 680px; margin: 0 auto; }
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 12px;
+  color: #c0392b;
+  font-weight: 700;
+  margin: 0;
+}
+
+h1 { font-size: 38px; margin: 6px 0 8px; }
+header p { line-height: 1.6; }
+
+code {
+  background: #1f2a1a;
+  color: #b8f28b;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+.tip {
+  background: #fff8e1;
+  border-left: 4px solid #f0a500;
+  padding: 12px 16px;
+  border-radius: 6px;
+  line-height: 1.6;
+  margin-top: 16px;
+}
+
+.receipt {
+  background: #fffef9;
+  border: 1px dashed #a9b89a;
+  border-radius: 10px;
+  padding: 20px 22px;
+  margin-top: 24px;
+  box-shadow: 0 10px 30px rgba(31, 42, 26, 0.08);
+}
+
+.receipt h2 {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #6f7f60;
+  margin: 0 0 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed #a9b89a;
+}
+
+#output { font-family: Consolas, "Courier New", monospace; font-size: 15px; }
+#output:empty::before { content: "Nothing logged yet. Write some JS, save, and refresh."; color: #9aa68d; }
+
+.line { padding: 4px 0; border-bottom: 1px dotted #e3e9da; white-space: pre-wrap; word-break: break-word; }
+.line.stage { margin-top: 14px; color: #2e7d32; font-weight: 700; border-bottom: none; }
+.line.error { color: #b3261e; background: #fdecea; padding: 6px 8px; border-radius: 6px; font-weight: 600; }
+
+footer { margin-top: 18px; font-size: 13px; color: #6f7f60; text-align: center; }
